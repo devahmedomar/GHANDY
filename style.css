@@ -1,0 +1,74 @@
+:root { --red:#e8420a; --navy:#0f1d38; --wood:#c9a27e; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  font-family: Tajawal, Tahoma, sans-serif;
+  color: var(--navy);
+  min-height: 100vh;
+  padding: 24px 14px;
+  /* مربعات زى واجهة المحل */
+  background:
+    linear-gradient(#ffffff38 2px, transparent 2px) 0 0 / 34px 34px,
+    linear-gradient(90deg, #ffffff38 2px, transparent 2px) 0 0 / 34px 34px,
+    var(--navy);
+}
+.card {
+  max-width: 420px;
+  margin: auto;
+  background: #fff;
+  border-radius: 18px;
+  border-bottom: 10px solid var(--wood);
+  padding: 32px 22px 22px;
+  text-align: center;
+}
+.card { overflow: hidden; }
+.cover { display: block; width: calc(100% + 44px); margin: -32px -22px 0; }
+h1 { font-weight: 800; font-size: 1.6rem; margin-top: 14px; }
+header p { color: #5b6477; }
+h2 { font-size: 1rem; margin: 28px 0 10px; }
+.btn {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--c, var(--navy));
+  color: #fff;
+  font: 500 1.05rem Tajawal, Tahoma, sans-serif;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn:hover { filter: brightness(1.12); }
+.btn:active { transform: scale(.98); }
+.primary { --c: var(--red); margin-top: 24px; font-weight: 800; }
+.pay { margin-top: 24px; }
+.pay { display: grid; gap: 10px; }
+.copy { background: #f3eef8; color: #3f1c60; }
+.copy span, .copy small { display: block; }
+.link {
+  background: none; border: 0; cursor: pointer;
+  color: var(--navy); font: 500 .95rem Tajawal, Tahoma, sans-serif;
+  text-decoration: underline; padding: 8px;
+}
+#share { margin-top: 18px; }
+#qr { width: 100%; max-width: 280px; margin: auto; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
+#toast {
+  position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+  background: #000; color: #fff; padding: 10px 18px; border-radius: 8px;
+  opacity: 0; pointer-events: none; transition: opacity .2s; white-space: nowrap;
+}
+#toast.show { opacity: 1; }
+
+.icons { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px 0; }
+.icons a {
+  width: 33.33%; display: grid; justify-items: center; gap: 6px;
+  color: var(--navy); text-decoration: none; font-weight: 500;
+}
+.icons i {
+  width: 62px; height: 62px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--c); color: #fff; font-size: 1.7rem;
+  transition: transform .15s;
+}
+.icons a:hover i { transform: scale(1.08); }
