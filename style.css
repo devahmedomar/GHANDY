@@ -21,7 +21,7 @@ body {
   text-align: center;
 }
 .card { overflow: hidden; }
-.cover { display: block; width: calc(100% + 44px); margin: -32px -22px 0; }
+.cover { display: block; height: auto; width: calc(100% + 44px); margin: -32px -22px 0; }
 h1 { font-weight: 800; font-size: 1.6rem; margin-top: 14px; }
 header p { color: #5b6477; }
 h2 { font-size: 1rem; margin: 28px 0 10px; }
