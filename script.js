@@ -19,6 +19,11 @@ async function copy(text, done) {
 
 $('copyPay').onclick = () => copy('ahmedghandy22@instapay', 'تم نسخ العنوان');
 
+$('copyVodafone').onclick = e => {
+  e.preventDefault();
+  copy('01065423260', 'تم نسخ رقم فودافون كاش: 01065423260');
+};
+
 $('toggleQr').onclick = e => {
   const qr = $('qr');
   qr.hidden = !qr.hidden;
