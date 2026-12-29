@@ -19,6 +19,11 @@ async function copy(text, done) {
 
 $('copyPay').onclick = () => copy('ahmedghandy22@instapay', 'تم نسخ العنوان');
 
+$('copyVodafone').onclick = e => {
+  e.preventDefault();
+  copy('01065423260', 'تم نسخ رقم فودافون كاش: 01065423260');
+};
+
 $('toggleQr').onclick = e => {
   const qr = $('qr');
   qr.hidden = !qr.hidden;
@@ -30,7 +35,7 @@ $('saveContact').onclick = () => {
   const vcard = [
     'BEGIN:VCARD', 'VERSION:3.0',
     'N:;غاندى كوليكشن;;;', 'FN:غاندى كوليكشن',
-    'TEL;TYPE=CELL:+201065423260',
+    'TEL;TYPE=CELL:+201289053508',
     'URL:https://www.facebook.com/profile.php?id=100076263275896',
     'END:VCARD'
   ].join('\r\n');
